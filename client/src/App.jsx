@@ -62,7 +62,7 @@ function App() {
 
     }}>
 
-      <h1>Bangalore House Price Prediction V.0.1</h1>
+      <h1>Bangalore House Price Estimation  V.0.1</h1>
 
       <hr />
 
